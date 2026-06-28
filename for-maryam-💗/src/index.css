@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Quicksand:wght@500;700&family=Playfair+Display:ital,wght@0,900;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-baloo: "Baloo 2", cursive;
+  --font-serif: "Playfair Display", Georgia, serif;
+
+  --color-p0: #fff9f2;
+  --color-p1: #ffd9e8;
+  --color-p2: #ff79b4;
+  --color-p3: #e94493;
+  --color-p4: #ff8aa5;
+  --color-a1: #ffc796;
+  --color-a2: #ffe894;
+  --color-a3: #a9efd6;
+  --color-a4: #b8dcff;
+  --color-a5: #dac1ff;
+  --color-ink: #3d1a30;
+  --color-ink2: #7a3f60;
+  --color-dark: #080618;
+  --color-glass: rgba(255, 255, 255, 0.28);
+  --color-glass-border: rgba(255, 255, 255, 0.55);
+}
+
+@keyframes auroraFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: hidden;
+  color: var(--color-ink);
+  background: linear-gradient(-40deg, #fff5f0, #ffd4e9, #edd4ff, #c4f0e8, #ffd4e9, #fff5f0);
+  background-size: 500% 500%;
+  animation: auroraFlow 22s ease infinite;
+}
+
+/* Custom glass scrollbar style */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(233, 68, 147, 0.2);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(233, 68, 147, 0.4);
+}
+

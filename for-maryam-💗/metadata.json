@@ -1,0 +1,6 @@
+{
+  "name": "For Maryam 💗",
+  "description": "An interactive, personalized love letter and surprise experience for Maryam from Sumair, featuring soft animations, romantic background music, games, and sweet Gemini-powered messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
